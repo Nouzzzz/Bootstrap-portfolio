@@ -1,0 +1,36 @@
+body {
+    scroll-behavior: smooth;
+}
+
+#about {
+    padding: 12px;
+    gap: 12px;
+    margin: 48px;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    transition: .3s;
+}
+
+.skill-badge {
+    margin: 5px;
+}
+
+@media(min-width:560px){
+    .products{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(min-width:768px){
+    .products{
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+@media(min-width:1024px){
+    .products{
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+}
